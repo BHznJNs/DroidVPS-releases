@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-labelledby="title desc">
+  <title id="title">DroidVPS 应用图标</title>
+  <desc id="desc">深灰蓝背景，略微倾斜的白色全面屏手机，其前方是上下错落的两个水平服务器模块。</desc>
+  <style>
+    /* 调色板：改这里即可统一修改整个图标 */
+    .bg { fill: #243B53; }
+    .phone-stroke { fill: none; stroke: #F8FAFC; stroke-width: 34; }
+    .phone-detail { fill: #F8FAFC; }
+    .server { fill: #F8FAFC; }
+    .slot { fill: #29445D; }
+    .indicator { fill: #58CBA7; }
+  </style>
+
+  <defs>
+    <!-- Material 风格双层投影：近距离接触阴影 + 柔和环境阴影 -->
+    <filter id="server-shadow" x="-15%" y="-22%" width="130%" height="155%" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="5" result="contact-blur"/>
+      <feOffset in="contact-blur" dx="0" dy="5" result="contact-offset"/>
+      <feFlood flood-color="#0B1724" flood-opacity="0.24" result="contact-color"/>
+      <feComposite in="contact-color" in2="contact-offset" operator="in" result="contact-shadow"/>
+      <feGaussianBlur in="SourceAlpha" stdDeviation="16" result="ambient-blur"/>
+      <feOffset in="ambient-blur" dx="0" dy="12" result="ambient-offset"/>
+      <feFlood flood-color="#0B1724" flood-opacity="0.18" result="ambient-color"/>
+      <feComposite in="ambient-color" in2="ambient-offset" operator="in" result="ambient-shadow"/>
+      <feMerge>
+        <feMergeNode in="ambient-shadow"/>
+        <feMergeNode in="contact-shadow"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- 背景不预设圆角：交给 Android Adaptive Icon 的系统蒙版裁切 -->
+  <rect class="bg" width="1024" height="1024"/>
+
+  <!-- 手机：纯旋转，无透视或错切。修改 rotate 的角度调节倾斜程度。 -->
+  <g id="phone" transform="rotate(12 512 512)">
+    <rect class="phone-stroke" x="313" y="151" width="398" height="722" rx="66"/>
+    <!-- 顶部相机胶囊与底部手势导航条 -->
+    <rect class="phone-detail" x="477" y="186" width="70" height="19" rx="9.5"/>
+    <rect class="phone-detail" x="449" y="813" width="126" height="15" rx="7.5"/>
+  </g>
+
+  <!-- 服务器前景：始终保持水平、等宽等高；整体错列以填充左右空间 -->
+  <g id="servers">
+    <!-- 上方服务器偏左 -->
+    <g id="server-top" transform="translate(0 -24)">
+      <rect class="server" x="228" y="372" width="492" height="148" rx="52" filter="url(#server-shadow)"/>
+      <rect class="slot" x="293" y="433" width="176" height="28" rx="14"/>
+      <circle class="indicator" cx="650" cy="446" r="32"/>
+    </g>
+    <!-- 下方服务器偏右 -->
+    <g id="server-bottom" transform="translate(0 -26)">
+      <rect class="server" x="304" y="553" width="492" height="148" rx="52" filter="url(#server-shadow)"/>
+      <rect class="slot" x="369" y="614" width="176" height="28" rx="14"/>
+      <circle class="indicator" cx="726" cy="627" r="32"/>
+    </g>
+  </g>
+</svg>
