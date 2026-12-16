@@ -8,7 +8,7 @@ export const templates = {
   headlineSecond: "into a ",
   headlineAccent: "pocket server",
   intro: html`Pick a template in DroidVPS and follow the prompts to get started. <strong>No root required</strong>.`,
-  download: "Get the Android app",
+  download: "Get it here",
   explore: "Explore use cases ↓",
   requirements: "Android 9 or later · ARM64",
   dashboard: "Dashboard",

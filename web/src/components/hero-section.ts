@@ -97,8 +97,8 @@ class HeroSection extends LocalizedElement {
         <div class="actions">
           <a
             class="cta"
-            href="https://github.com/BHznJNs/DroidVPS-releases/releases"
-            >${msg("获取安卓版", { id: "download" })}</a
+            href="https://github.com/BHznJNs/DroidVPS-releases/releases/latest"
+            >${msg("点此下载", { id: "download" })}</a
           ><a href="#uses">${msg("看看能做什么 ↓", { id: "explore" })}</a>
         </div>
         <small
