@@ -1,0 +1,16 @@
+body {
+  margin: 0;
+  background: #faf9f4;
+  color: #172f44;
+  font:
+    16px/1.65 Arial,
+    "Microsoft YaHei",
+    sans-serif;
+}
+main,
+site-header,
+site-footer {
+  display: block;
+  width: min(1120px, 90%);
+  margin: auto;
+}

@@ -1,0 +1,20 @@
+{
+  "dependencies": {
+    "@lit/localize": "^0.12.2",
+    "lit": "^3.3.3",
+    "lucide": "^1.93.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3",
+    "vite": "^8.4.4"
+  },
+  "name": "droidvps-web",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit"
+  },
+  "private": true
+}
