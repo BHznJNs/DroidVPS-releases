@@ -99,7 +99,7 @@ class UseCases extends LocalizedElement {
       <div class="agent">
         <div>
           <h3>
-            ${msg("不懂服务器？告诉 Agent 你想做什么", { id: "agentTitle" })}
+            ${msg("不会用服务器？告诉 Agent 你想做什么", { id: "agentTitle" })}
           </h3>
           <p>
             ${msg("DroidVPS 内置 MCP 服务。在「概览」复制 MCP 地址，把它添加到你日常使用的 Agent 中，就能用日常语言让它帮你部署服务。", { id: "agentBody" })}
