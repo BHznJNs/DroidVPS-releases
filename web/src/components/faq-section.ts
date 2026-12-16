@@ -35,9 +35,7 @@ class FaqSection extends LocalizedElement {
         </p>
       </details>
       <details>
-        <summary>
-          ${msg("怎么知道手机还能不能带得动？", { id: "capacity" })}
-        </summary>
+        <summary>${msg("怎么知道手机还能不能带得动？", { id: "capacity" })}</summary>
         <p>
           ${msg("在「概览」查看内存、存储和电池温度。资源紧张时，可以在「服务」里停掉暂时不用的服务。遇到启动问题，也可以查看对应的运行日志。", { id: "capacityAnswer" })}
         </p>
